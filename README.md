@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://amdlt.github.io/dead-acres/"><img src="page/img/readme-banner.jpg" alt="Dead Acres. Somewhere in the fog, a light is still on. Free, Mac and Windows, solo or up to 6." width="100%"></a>
+  <a href="https://rising-tower-studios.github.io/dead-acres/"><img src="page/img/readme-banner.jpg" alt="Dead Acres. Somewhere in the fog, a light is still on. Free, Mac and Windows, solo or up to 6." width="100%"></a>
 </p>
 
 <p align="center">
@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <a href="https://amdlt.github.io/dead-acres/"><img src="page/img/readme-page.png" alt="See the game's page" width="300"></a>
+  <a href="https://rising-tower-studios.github.io/dead-acres/"><img src="page/img/readme-page.png" alt="See the game's page" width="300"></a>
 </p>
 
 <p align="center">
